@@ -1,1 +1,32 @@
-# Online College Management Systemecho.echo ## Project Overviewecho This is a web-based Online College Management System developed using Python and Django.echo.echo ## Problem Statementecho Manual management of student information requires time and effort. This project helps manage student records digitally.echo.echo ## Objectivesecho - Manage student information.echo - Store student records digitally.echo - Reduce paperwork.echo - Provide easy access to student details.echo.echo ## Technologies Usedecho - Pythonecho - Djangoecho - HTMLecho - CSSecho - MariaDB / SQLiteecho - Git and GitHubecho.echo ## Modulesecho - Student Managementecho - Student Registrationecho - Admin Panelecho.echo ## GitHub Repositoryecho https://github.com/jadhavsonal590-sj/Online-College-Management-Systemecho.echo ## Conclusionecho This project demonstrates student information management using Django. Git and GitHub are used for version control, branching, committing and collaboration.
+# Online College Management System
+
+## Project Overview
+This is a web-based Online College Management System developed using Python and Django.
+
+## Problem Statement
+Manual management of student information requires time and effort. This project helps manage student records digitally.
+
+## Objectives
+- Manage student information.
+- Store student records digitally.
+- Reduce paperwork.
+- Provide easy access to student details.
+
+## Technologies Used
+- Python
+- Django
+- HTML
+- CSS
+- MariaDB / SQLite
+- Git and GitHub
+
+## Modules
+- Student Management
+- Student Registration
+- Admin Panel
+
+## GitHub Repository
+https://github.com/jadhavsonal590-sj/Online-College-Management-System
+
+## Conclusion
+This project demonstrates student information management using Django. Git and GitHub are used for version control, branching, committing and collaboration.
