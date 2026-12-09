@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Online College Management System
 
 ## Project Overview
@@ -30,3 +31,9 @@ https://github.com/jadhavsonal590-sj/Online-College-Management-System
 
 ## Conclusion
 This project demonstrates student information management using Django. Git and GitHub are used for version control, branching, committing and collaboration.
+
+## Feature Branch
+
+Feature Branch: feature-login
+Feature login branch documentation updated.
+
